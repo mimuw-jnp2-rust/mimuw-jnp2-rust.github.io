@@ -1,4 +1,32 @@
-use std::collections::HashSet;
+use std::{collections::HashSet, println, unreachable};
+
+struct CustomIterable {
+    a: i32,
+    b: i32,
+    c: i32,
+    next: i32,
+}
+
+impl Iterator for CustomIterable {
+    type Item = i32;
+
+    fn next(&mut self) -> Option<Self::Item> {
+        self.next += 1;
+        match self.next {
+            1 => Some(self.a),
+            2 => Some(self.b),
+            3 => Some(self.c),
+            4 => None,
+            _ => unreachable!("Unexpected iterator use "),
+        }
+    }
+}
+
+impl CustomIterable {
+    fn new(a: i32, b: i32, c: i32) -> Self {
+        CustomIterable { a, b, c, next: 0 }
+    }
+}
 
 fn main() {
     // Various ways to create a String.
@@ -55,4 +83,8 @@ fn main() {
     while let Some(s) = empty_strings_iter.next_back() {
         assert!(s.is_empty());
     }
+
+    let custom = CustomIterable::new(1, 2, 4);
+    let mapped = custom.map(|x|{x});
+    mapped.for_each(|a| println!("{}", a));
 }
