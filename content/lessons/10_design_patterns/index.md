@@ -1,9 +1,9 @@
 +++
 title = "Design patterns"
-date = 2035-11-25
+date = 2026-11-25
 weight = 1
 [extra]
-lesson_date = 2035-11-26
+lesson_date = 2026-11-25
 +++
 
 ## Object-oriented programming and Rust
@@ -33,5 +33,3 @@ For a lot of apps, it's convenient to use the polished [clap](https://docs.rs/cl
 ## No new assignments this week
 
 Please work on the first iteration of the big project instead.
-
-NOTE: Remember that last week's project has a two week deadline, so you should submit it before the **next** lesson.
