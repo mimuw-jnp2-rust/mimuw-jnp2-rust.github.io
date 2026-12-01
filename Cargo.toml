@@ -102,5 +102,13 @@ path = "content/lessons/07_smart_pointers/ref_count.rs"
 name = "07_weak_ref"
 path = "content/lessons/07_smart_pointers/weak_ref.rs"
 
+[[bin]]
+name = "11_waker"
+path = "content/lessons/11_async_1/waker.rs"
+[[bin]]
+name = "11_executor"
+path = "content/lessons/11_async_1/executor.rs"
+
 [dependencies]
 rand = "0.8"
+futures = "0.3"
