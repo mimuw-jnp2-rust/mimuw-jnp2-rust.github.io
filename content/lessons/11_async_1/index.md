@@ -10,10 +10,7 @@ lesson_date = 2026-12-02
 
 This week we will start with a basics of asynchronicity. While the async features of the Rust language are usually used through third-party library, it's still important to know the basics.
 
-
-We recently got our feet wet with the async/await functionality of Rust by using the Tokio library. With this basic understanding of what we expect out of `futures`, let's try to come up with their details ourselves.
-
-We know that, when asked, a future can either give us a ready value or still be waiting for it. Asking about the future's result is called _polling_. Our future could look something like this:
+Asking about the future's result is called _polling_. Our future could look something like this:
 
 ```rust
 trait SimpleFuture {
