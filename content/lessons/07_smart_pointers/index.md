@@ -78,4 +78,3 @@ Corporations. Individual repositories will be created on faculty Gitlab.
 Deadline:
 
 - Both groups: 18.11 (Wednesday), 23:59.
-
