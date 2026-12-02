@@ -90,7 +90,7 @@ fn main() {
 
     let waker = Waker::noop();
 
-    let context = &mut Context::from_waker(&waker);
+    let context = &mut Context::from_waker(waker);
 
     let state = future.poll_unpin(context);
 
