@@ -1,9 +1,9 @@
 +++
-title = "Async: Part 1"
-date = 2035-12-03
+title = "Async: Part 2"
+date = 2026-12-09
 weight = 1
 [extra]
-lesson_date = 2035-12-03
+lesson_date = 2026-12-09
 +++
 
 ### Obligatory reading
