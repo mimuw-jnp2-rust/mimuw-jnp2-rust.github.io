@@ -1,9 +1,9 @@
 +++
 title = "Macros: Part 1 (declarative)"
-date = 2035-12-17
+date = 2026-12-16
 weight = 1
 [extra]
-lesson_date = 2035-12-17
+lesson_date = 2026-12-16
 +++
 
 ## Obligatory reading
